@@ -1,0 +1,3 @@
+email,password,expected
+ravitejaabd17@gmail.com,Pawanteja1*,PASS
+wrong@test.com,11111,FAIL
